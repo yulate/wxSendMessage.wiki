@@ -89,3 +89,24 @@ Linux也差不多一样,放在同一目录下给与wxSendMessage读写执行权�
 chmod 777 wxSendMessage
 ./wxSendMEssage
 ```
+
+## 自动化发送
+
+### linux版
+先将程序和配置文件上传到服务器并给予执行权限。
+![image](https://user-images.githubusercontent.com/53947823/187042207-b540bc67-c9b3-4785-b409-3f44e64e0bb8.png)
+输入如下命令
+```
+crontab -e
+```
+写入如下计划任务,意思就是每天早上八点整执行程序，我这是是main，如果你下载的是叫wxSendMessage的话计划任务也需自行修改。
+```
+0 8 * * * /home/admin/main
+```
+![image](https://user-images.githubusercontent.com/53947823/187042248-d8777cee-b32a-4f2c-a0bf-cab00bfc0856.png)
+
+### windows版
+windows太蠢了，懒得搞。
+
+### github托管
+咕咕咕
