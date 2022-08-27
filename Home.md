@@ -37,3 +37,25 @@ City:
 #### AppId && AppSecret
 这两个参数是微信测试号的api接口的参数，需要先去 https://mp.weixin.qq.com/debug/cgi-bin/sandbox?t=sandbox/login 中微信扫码获取，获取到填入config中即可。
 ![image](https://user-images.githubusercontent.com/53947823/187041426-a52d00ab-f55f-423f-94ed-46369322ce60.png)
+
+#### ToUserID
+这个是你想发给谁就填谁的ID，这个ID的获取先需要他扫描二维码关注你创建的这个公众。如下图微信号部分的一串数字即是ID。
+![image](https://user-images.githubusercontent.com/53947823/187041492-7f1ed51e-3ae3-48d9-8f02-ab6795c65744.png)
+
+#### TemplateId
+这里的模板是我写死的，如果想要修改的话就想要去改动我的代码，不想修改的话按照我的模板填入使用即可。
+
+```
+{{date.DATA}}
+城市：{{city.DATA}}
+天气：{{weather.DATA}}
+当前气温:{{real.DATA}}
+最低气温: {{lowest.DATA}}
+最高气温: {{highest.DATA}}
+今天是我们恋爱的第{{love_day.DATA}}天
+爱你哟！
+{{lovePoems.DATA}}
+```
+点击新增测试模板，在模板标题处需要认真填写，你这里写啥到时候发过去信息的标题就是啥，模板内容处将上面部分的模板复制填入保存即可，保存完毕后就能成功活动模板ID。
+![image](https://user-images.githubusercontent.com/53947823/187041570-035fca68-b8c6-4ec2-8db5-35bd7d1cf74d.png)
+
