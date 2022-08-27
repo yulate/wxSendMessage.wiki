@@ -34,3 +34,6 @@ LoveTime:
 # 天气预报所展示的城市，如北京市
 City:
 ```
+#### AppId && AppSecret
+这两个参数是微信测试号的api接口的参数，需要先去 https://mp.weixin.qq.com/debug/cgi-bin/sandbox?t=sandbox/login 中微信扫码获取，获取到填入config中即可。
+![image](https://user-images.githubusercontent.com/53947823/187041426-a52d00ab-f55f-423f-94ed-46369322ce60.png)
