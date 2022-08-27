@@ -59,3 +59,33 @@ City:
 点击新增测试模板，在模板标题处需要认真填写，你这里写啥到时候发过去信息的标题就是啥，模板内容处将上面部分的模板复制填入保存即可，保存完毕后就能成功活动模板ID。
 ![image](https://user-images.githubusercontent.com/53947823/187041570-035fca68-b8c6-4ec2-8db5-35bd7d1cf74d.png)
 
+#### TianApi
+这里的话就比较复杂一点，需要去使用天行API，打开天行API官网https://www.tianapi.com/ 进行注册，在控制台-数据管理-我申请的接口里面点击申请接口，这里需要申请两个接口
+- 天气预报API接口
+- 古代情诗API接口
+![image](https://user-images.githubusercontent.com/53947823/187041711-968538f7-3440-431b-bdab-142ec52beea3.png)
+
+搜索后选择励志古言，并且点击申请接口。
+
+申请后如下图所示
+![image](https://user-images.githubusercontent.com/53947823/187041808-7b5a0620-cd0f-4ff5-9dc4-aa8a53a16ffd.png)
+记住一定要先点申请再测试！
+
+这里我们点击右边的在线测试
+![image](https://user-images.githubusercontent.com/53947823/187041826-dae55e9a-0761-4c21-8008-23f89a61bcc0.png)
+这里你会得到你的key，将这个key填入config.txt对应位置即可。
+
+#### LoveTime
+这个没啥好说的，填写你们在一起的那个日期即可，如2021-12-27
+
+#### City
+接收信息的那个人在那个城市就填哪个城市，如北京市
+
+### 基本使用
+windows的话就只需将wxSendMessage.exe和config.txt放在同一个文件夹下双击打开wxSendMessage.exe即可成功发送。
+
+Linux也差不多一样,放在同一目录下给与wxSendMessage读写执行权限，再运行即可
+```
+chmod 777 wxSendMessage
+./wxSendMEssage
+```
