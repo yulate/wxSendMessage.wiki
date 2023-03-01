@@ -2,7 +2,7 @@ Welcome to the wxSendMessage wiki!
 
 ## 使用说明
 ### 下载文件
-在[Releases](https://github.com/yulate/wxSendMessage/releases)中直接提供我编译好的程序，卡箱即用，如果是windows系统需下载如下两个文件
+在[Releases](https://github.com/yulate/wxSendMessage/releases)中直接提供我编译好的程序，开箱即用，如果是windows系统需下载如下两个文件
 - wxSendMessage.exe
 - config.txt
 
